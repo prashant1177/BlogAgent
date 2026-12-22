@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+APScheduler>=3.10,<4
+google-genai>=1.0,<4
+pydantic>=2,<3
+pymongo[srv]>=4.9,<5
+python-dotenv>=1,<2
